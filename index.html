@@ -40,7 +40,7 @@
 <div class="upgradeBox">
     <button id="buyMotivationUpgrade" class="upgrade" onclick="buyMotivation()">Purchase Motivation <br> (COST: 500)</button>
     <button id="buyCuckUpgrade" class="upgrade" onclick="buyCuck()">Purchase "Kings throne" (COST: 1000)</button>
-    <button id="buyServantUpgrade" class="upgrade" onclick="buyServant()">Purchase indentured servant (COST: 1000)</button>
+    <button id="buyServantUpgrade" class="upgrade" onclick="buyServant()">Purchase servant <br> (COST: 1250)</button>
     <button id="buyASMRUpgrade" class="upgrade" onclick="buyASMR()">Purchase ASMR (COST:2000)</button>
     <button id="buyGambleUpgrade" class="upgrade" onclick="buyGamble()">Purchase gamble (COST:2000)</button>
     <button id="buyPotionUpgrade" class="upgrade" onclick="buyPotion()">Purchase "strength potion" (COST:5000)</button>
@@ -225,9 +225,9 @@ function buyMotivation(){
 }}}
 
 function buyServant(){
-    if (cookies >= 1000){
+    if (cookies >= 1250){
     if (buyServantPurchased === false){
-    cookies = cookies - 1000
+    cookies = cookies - 1250
     updateCount()
     backToWork();
 
