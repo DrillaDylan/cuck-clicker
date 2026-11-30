@@ -260,12 +260,12 @@ function toggleAudio() {
 
 function guess() {
 
-    if (cookies >= 500){
+    if (cookies > 100){
 
-        cookies = cookies - 500;
+        cookies = cookies - 0.1*cookies;
         updateCount()
 
-        if (67 === Math.floor(Math.random() * 100)) {
+        if (1 === Math.floor(Math.random() * 10)) {
         
             alert("Holy shit you actually won god damn"); cookies = cookies + cookieClick * 5000;
             updateCount()}
