@@ -262,7 +262,7 @@ function guess() {
 
     if (cookies > 100){
 
-        cookies = cookies - 0.1*cookies;
+        cookies = cookies - (0.1*cookies);
         updateCount()
 
         if (1 === Math.floor(Math.random() * 10)) {
