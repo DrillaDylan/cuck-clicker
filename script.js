@@ -1,4 +1,4 @@
- let cookies = 0;
+	let cookies = 0;
 
     let cookieClick = 1;
 
@@ -36,7 +36,8 @@
     let buyGamblePurchased = false;
     let buyPotionPurchased = false;
 
-	 setInterval(()=>{ if (cookies > 100000000){alert("stop hacking you fuck")}},1000);
+	hacking =false;
+	setInterval(()=>{ if (cookies > 100000000)(hacking === false){alert("stop hacking you fuck"); hacking = true; }},1000);
 
 
     if (window.innerHeight > 912) {
