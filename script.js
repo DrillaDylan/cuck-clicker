@@ -37,7 +37,7 @@
     let buyPotionPurchased = false;
 
 	let hacking =false;
-	setInterval(()=>{ if (cookies > 100000000)(hacking === false){alert("stop hacking you fuck"); hacking = true; }},1000);
+	setInterval(()=>{ if (cookies > 100000000 && hacking === false){alert("stop hacking you fuck"); hacking = true; }},1000);
 
 
     if (window.innerHeight > 912) {
