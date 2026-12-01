@@ -38,8 +38,8 @@
 
 	let hacking =false;
 	setInterval( ()=> {
-		if (cookies > 100000000 && hacking === false) {
-			alert("stop hacking you fuck");
+		if (cookies > 10000000000 && hacking === false) {
+			alert("stop hacking you fuck, or if you're just really good please continue.");
 			hacking = true; 
 		}
 	},1000);
