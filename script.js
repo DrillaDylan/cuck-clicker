@@ -153,10 +153,10 @@ function buyServant(){
 
 function buyASMR(){
 
-    if (cookies >= 2000){
+    if (cookies >= 1750){
     if (buyASMRPurchased === false){
 
-    cookies = cookies - 2000
+    cookies = cookies - 1750;
     updateCount()
 
     document.getElementById("buyASMRUpgrade").classList.add("greyedOut");
@@ -170,7 +170,7 @@ function buyGamble(){
     if (cookies >= 2000){
     if (buyGamblePurchased === false){
 
-    cookies = cookies - 1;
+    cookies = cookies - 2000;
     updateCount()
 
     document.getElementById("buyGambleUpgrade").classList.add("greyedOut");
@@ -262,7 +262,7 @@ function guess() {
 
     if (cookies > 100){
 
-        cookies = cookies - (0.1*cookies);
+        cookies = Math.floor(cookies - (0.1*cookies));
         updateCount()
 
         if (1 === Math.floor(Math.random() * 10)) {
