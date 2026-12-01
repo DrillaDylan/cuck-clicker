@@ -254,7 +254,7 @@ body::-webkit-scrollbar {
    cursor: pointer;
    font-size: 20px;
    color: rgb(25, 232, 25);
-   font-weight: 500;
+   font-weight: 800;
 }
 
 #mineImage{
