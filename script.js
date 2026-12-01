@@ -267,7 +267,7 @@ function guess() {
 
         if (1 === Math.floor(Math.random() * 10)) {
         
-            alert("Holy shit you actually won god damn"); cookies = cookies + cookieClick * 5000;
+            alert("Holy shit you actually won god damn"); cookies = cookies + cookieClick * 1000;
             updateCount()}
 
 } else {
