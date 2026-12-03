@@ -215,9 +215,10 @@ function backToWork() {
     if (slaveInterval === null) {
         slaveInterval = setInterval(addCookies, 250);
     }
+	document.getElementById("WhipAudio").play():
     document.getElementById("dudePic").src = "actualImgs/oldServant.jpg";
     document.getElementById("dudePic").classList.add("workingDudeImg");
-    setTimeout ( tiredOfWork, sleepTime())
+    setTimeout ( tiredOfWork, sleepTime());
 
 
     whip.remove();
