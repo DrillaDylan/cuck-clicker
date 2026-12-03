@@ -19,7 +19,7 @@
 
     const cuckFeature = document.createElement("button");
 
-    const asmrVar = document.getElementById("audioEl"); 
+    const asmrVar = document.getElementById("ASMRAudio"); 
     let isPlaying = false;
 
     const cuckBox = document.getElementById("quad1");
