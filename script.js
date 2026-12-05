@@ -263,10 +263,10 @@ function guess() {
 
     if (cookies > 100){
 
-        cookies = Math.floor(cookies - (0.1*cookies));
+        cookies = Math.floor(cookies - (0.2*cookies));
         updateCount()
 
-        if (1 === Math.floor(Math.random() * 10)) {
+        if (1 === Math.floor(Math.random() * 20)) {
         
             alert("Holy shit you actually won god damn"); cookies = cookies + cookieClick * 1000;
             updateCount()}
