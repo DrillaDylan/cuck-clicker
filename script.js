@@ -38,7 +38,7 @@
 
 	let hacking =false;
 	setInterval( ()=> {
-		if (cookies > 10000000000 && hacking === false) {
+		if (cookies > 100000000000 && hacking === false) {
 			alert("stop hacking you fuck, or if you're just really good please continue.");
 			hacking = true; 
 		}
@@ -293,9 +293,9 @@ function drinkFunction() {
 
 function win() {
 
-        if (cookies >=100000) {
+        if (cookies >=1000000) {
             if (buyCuckPurchased && buyMotivationPurchased && buyServantPurchased && buyASMRPurchased && buyGamblePurchased && buyPotionPurchased) {
-            cookies = cookies - 100000;
+            cookies = cookies - 1000000;
             updateCount()
             alert ('you win yay!!!!!!!!! Now get a job.');
             tPic.setAttribute("src", "actualImgs/trophy.png" );
