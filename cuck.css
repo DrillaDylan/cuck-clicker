@@ -84,7 +84,7 @@ body::-webkit-scrollbar {
     height: 50px;
     font-size: 22px;
     cursor: pointer;
-    font-weight:600;
+    font-weight:500;
 }
 
 .activeUpgrades{
