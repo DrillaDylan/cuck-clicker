@@ -80,7 +80,7 @@ body::-webkit-scrollbar {
 .winButton {
     margin-top:40px;
     background-color: yellow;
-    width: 450px;
+    width: 500px;
     height: 50px;
     font-size: 22px;
     cursor: pointer;
